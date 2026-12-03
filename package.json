@@ -1,0 +1,23 @@
+{
+  "name": "wikijs-block-date-url",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Wiki.js 3.x content block that opens a URL with the selected date.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "npm run build && node --test"
+  },
+  "dependencies": {
+    "lit": "3.3.3"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "16.0.3",
+    "@rollup/plugin-terser": "1.0.2",
+    "rollup": "4.68.1"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
