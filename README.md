@@ -5,15 +5,17 @@ tab. It replaces each `{date}` with the selected date in `YYYY-MM-DD` format.
 
 ## Build and install
 
-Use Node.js 24 or later and npm. From this directory, run:
+This project only builds a `.wkblock` file. Use Node.js 24 or later and npm.
+From this directory, run:
 
 ```sh
-npm ci
+npm ci --include=dev
 npm run build
 ```
 
 Upload `dist/block-date-url.wkblock` under **Administration → Content Blocks →
-Install Block**. The build includes Lit and does not need a Wiki.js checkout.
+Install Block**. The build bundles Lit into the file. The wiki does not need npm
+or a copy of this project.
 
 ## Use the block
 
