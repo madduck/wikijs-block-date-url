@@ -2,7 +2,7 @@ export const definition = {
   block: 'date-url',
   name: 'Date URL',
   description: 'Opens a URL with the selected date.',
-  icon: 'calendar',
+  icon: 'calendar-search',
   props: [
     {
       name: 'urlTemplate',

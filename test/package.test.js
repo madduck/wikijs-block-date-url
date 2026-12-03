@@ -18,6 +18,7 @@ test('builds a Wiki.js v1 package with the Date URL definition and module', asyn
   const header = JSON.parse(gunzipSync(pkg.subarray(16, headerEnd)))
   assert.equal(header.block, 'date-url')
   assert.equal(header.definition.block, header.block)
+  assert.equal(header.definition.icon, 'calendar-search')
   assert.equal(header.definition.version, version)
   assert.deepEqual(
     header.definition.props.map((prop) => prop.name),
