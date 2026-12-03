@@ -70,8 +70,8 @@ export class BlockDateUrlElement extends LitElement {
   render() {
     return html`
       <form @submit=${this._submit}>
-        <label>Date <input name="date" type="date" required /></label>
-        <button type="submit">${this.buttonTitle ?? 'Open'}</button>
+        <input name="date" type="date" required />
+        <button type="submit">${this.buttonTitle ?? 'Go'}</button>
         ${
           this._invalidTemplate
             ? html`<span role="alert">Use an HTTP, HTTPS, or relative URL with {date}.</span>`
